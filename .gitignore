@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Scraper çıktıları (büyük veri dosyaları, repoda tutulmayacak)
+*.json
+*.html
+*.txt
+!requirements.txt
+
+# macOS
+.DS_Store
+
+# Xcode
+ios/**/*.xcuserstate
+ios/**/xcuserdata/
+ios/**/DerivedData/
+ios/**/*.xcworkspace/xcuserdata/
+ios/build/
+
+# Ortam değişkenleri / gizli bilgiler
+.env
+*.pem
